@@ -1,6 +1,6 @@
-# greenfield-workflow
+# UM EECS 498-002 Embedded AI project repo template
 
-A downloadable design workflow for coding agents on a **semester-long greenfield
+A downloadable design workflow for coding agents on a **semester-long MDE
 project** where a team starts from a stakeholder problem. The workflow comprises the
 rules, design contract, algorithmic scoping tool, and skills that together carry a
 team from elevator pitch to usability-tested MVP. You can use any coding agent and
