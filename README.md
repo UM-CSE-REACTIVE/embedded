@@ -21,6 +21,8 @@ embedded/
 ├── AGENTS.md            the agent's standing rules (your agent reads this)
 ├── AGENTS-EXEC.md       the permission-to-run-anything protocol
 ├── HONOR-CODE-PLEDGE.md the Honor Code and Peer-Review Pledge (include in your AGENTS.md)
+├── .claude/skills       → .agents/skills (symlink, for Claude Code)
+├── .opencode/skills     → .agents/skills (symlink, for OpenCode)
 ├── tools/
 │   └── algorithmic_scoping.py   the scope-sizing script (runs as-is)
 ├── .agents/skills/
@@ -44,17 +46,11 @@ the getting-started guide) and clone it locally. Everything the workflow
 produces lives in that repository: README.md, WORKFLOW.md, and the
 subfolders below.
 
-**Step 3 — pick your harness.** The skills are discovered natively by
-pi, Codex and Antigravity — nothing to install. Claude Code and OpenCode
-need one command from the repo root:
-
-```bash
-ln -s ../.agents/skills .claude/skills    # Claude Code
-ln -s ../.agents/skills .opencode/skills  # OpenCode
-```
-
-(`cp -R .agents/skills .claude/skills` — or the `.opencode/skills`
-variant — works everywhere symlinks don't.)
+**Step 3 — pick your harness.** Nothing to install: the repo ships
+`.claude/skills` and `.opencode/skills` as symlinks to `.agents/skills/`,
+which pi, Codex and Antigravity also discover natively. On Windows,
+checkouts materialize symlinks as plain text files — there, run
+`cp -R .agents/skills .claude/skills` (and the `.opencode/skills` variant).
 
 If your harness is not listed: point it at the `AGENTS.md` at the repo
 root (Claude Code: CLAUDE.md; Codex/OpenCode: AGENTS.md as is; others:
