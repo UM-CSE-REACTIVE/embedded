@@ -13,7 +13,7 @@ dependencies, no accounts. Copying files is the whole installation.
 ## What you get
 
 ```
-greenfield-workflow/
+embedded/
 ├── README.md            ← you are here
 ├── WORKFLOW.md          the semester contract (read, not run, by the agent)
 ├── rules/
