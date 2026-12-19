@@ -16,6 +16,7 @@ dependencies, no accounts. The repo layout is the installation.
 ```
 embedded/
 ├── README.md            ← you are here
+├── .gitignore           the course ignore rules (build artifacts, caches)
 ├── WORKFLOW.md          the semester contract (read, not run, by the agent)
 ├── AGENTS.md            the agent's standing rules (your agent reads this)
 ├── AGENTS-EXEC.md       the permission-to-run-anything protocol
