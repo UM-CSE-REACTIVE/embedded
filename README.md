@@ -22,13 +22,14 @@ embedded/
 ├── AGENTS-EXEC.md       the permission-to-run-anything protocol
 ├── tools/
 │   └── algorithmic_scoping.py   the scope-sizing script (runs as-is)
-└── .agents/skills/
-    ├── grill-me/        converge a settled design into a plan/story-map draft
-    ├── debug/           root cause before any fix
-    ├── review/          review a change: bugs, risk, leanness, restructuring
-    ├── comprehension/   naive-reader auditor (a persona, not a command)
-    ├── design-critic/   hostile risk auditor for operational proposals (persona)
-    └── {go,py,rs,ts,kotlin,swift}-style/
+├── .agents/skills/
+│   ├── grill-me/        converge a settled design into a plan/story-map draft
+│   ├── debug/           root cause before any fix
+│   ├── review/          review a change: bugs, risk, leanness, restructuring
+│   ├── comprehension/   naive-reader auditor (a persona, not a command)
+│   ├── design-critic/   hostile risk auditor for operational proposals (persona)
+│   └── {go,py,rs,ts,kotlin,swift}-style/
+└── plans/               the design documents of record (see plans/README.md)
 ```
 
 ## Install — step by step

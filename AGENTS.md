@@ -23,9 +23,9 @@ nothing to invoke. Its three load-bearing lines:
   stance arrives at scoping and convergence, against artifacts that
   already exist.
 * **Settle through artifacts before converging.** Pain points, scope
-  menus, proposals, and acceptance criteria go into one living
-  `PROJECT.md`; the students choose between artifacts, and the story map
-  locks what they chose.
+  menus, proposals, and acceptance criteria go into the eleven section
+  files under `plans/`; the students choose between artifacts, and the
+  story map locks what they chose.
 
 ## Craftsman's Creed
 

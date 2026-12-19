@@ -22,27 +22,33 @@ the surrounding artifact sprawl does not.
   students' work is interviews, choices, and the viva they must be able
   to pass.
 
-## One living document
+## The design documents
 
-The whole term lives in a single `PROJECT.md` in the team repo, built
-section by section — never one-shot. The old pipeline's
-separate artifacts collapse into its sections; submission
-packs are exports of these sections, never separate writing:
+The design document is eleven section files in `plans/`, one per
+section below, built section by section across the beats — never
+one-shot, never a single megafile. The old pipeline's separate
+artifacts collapse into these files; submission packs are assembled
+from them, never re-written:
 
 ```
-PROJECT.md
-  1. Pitch & value proposition      (beat 1)
-  2. Questionnaire                  (beat 2)
-  3. Pain points & wants            (beat 2 — the tables)
-  4. Ideas                          (beat 3)
-  5. Scope menu & the pick          (beat 4)
-  6. Technical proposal             (beat 5)
-  7. Acceptance criteria            (beat 5 — Gherkin, per feature)
-  8. Story map                      (beat 5 — the locked contract)
-  9. UX specification               (beat 7)
- 10. Usability findings             (beat 8)
- 11. Alternatives & rejections      (beat 5 — viva armor, see below)
+plans/01-pitch.md                 (beat 1)
+plans/02-questionnaire.md         (beat 2)
+plans/03-pain-points.md           (beat 2 — the tables)
+plans/04-ideas.md                 (beat 3)
+plans/05-scope-menu.md            (beat 4)
+plans/06-technical-proposal.md    (beat 5)
+plans/07-acceptance-criteria.md   (beat 5 — Gherkin, per feature)
+plans/08-story-map.md             (beat 5 — the locked contract)
+plans/09-ux-specification.md      (beat 7)
+plans/10-usability-findings.md    (beat 8)
+plans/11-alternatives.md          (beat 5 — viva armor, see below)
 ```
+
+§N in this document refers to section N — the corresponding file in
+`plans/`. `plans/README.md` is the registry of record, and the project
+Wiki's table of contents mirrors it for grading and public
+documentation. Skills such as `/grill-me` may write additional working
+plans alongside the eleven; those are working papers, not sections.
 
 **No code, ever, before beat 9.** During beats 1–8 the agent resists
 the impulse to create code: design discussion only, prose and
@@ -178,7 +184,7 @@ defends this choice, and the script output is its evidence.
 ### Beat 5 — Converge: proposal, criteria, story map, contract
 
 With the scope picked, the convergence machinery runs — this is where
-`/grill-me` applies if installed (see rules/AGENTS.md), with the
+`/grill-me` applies if installed (see `AGENTS.md`), with the
 interview working the settled scope:
 
 1. **§6 Technical proposal**: prose and block diagrams, still no code.
@@ -201,9 +207,9 @@ interview working the settled scope:
    implementation sessions from hallucinating decisions the team never
    made.
 
-The `/grill-me` draft, where used, is working paper; `PROJECT.md`
-§6–§8 are the durable record it is transcribed into — the interview
-closes, the document remains.
+The `/grill-me` draft, where used, is working paper; `plans/06-technical-proposal.md`,
+`07-acceptance-criteria.md` and `08-story-map.md` are the durable record it is
+transcribed into — the interview closes, the documents remain.
 
 The beat closes with a comprehension audit (§1–§8, fresh context)
 and, when the proposal's failure modes are operational — background
@@ -316,7 +322,7 @@ trigger contract renegotiation, not a silent edit.
 
 Only now does code exist, and it arrives under the rules layer:
 
-* Every run follows `rules/AGENTS-EXEC.md` — the three-gate protocol
+* Every run follows `AGENTS-EXEC.md` — the three-gate protocol
   under an explicit grant. Static Output Only holds by default.
 * Each language's style skill loads before writing or reviewing its
   code.
@@ -343,7 +349,7 @@ so the UX spec the code implements is the one that survived testing:
 decides. Card-to-code links are maintained as features complete,
 merged/duplicated code is flagged for card merging rather than counted
 twice, and the final Wiki documentation (Getting Started, architecture,
-LLM usage notes) is assembled from `PROJECT.md` sections — exports, never
+LLM usage notes) is assembled from the `plans/` section files — exports, never
 fresh writing.
 
 ## The viva alignment
@@ -374,7 +380,7 @@ workflow's fact source; no design lightens them. What it removes is
 everything around them: the copy-paste between sessions (the agent
 holds context; fresh-context audits are one dispatch or one new chat),
 the per-artifact critique loops (one critic per beat, second rounds only
-on Blockers), and the artifact sprawl (one `PROJECT.md`, exports as
+on Blockers), and the artifact sprawl (eleven section files, exports as
 submissions). The term's workload concentrates where the learning is —
 talking to people, making choices, defending them — and drains away
 from the busywork.

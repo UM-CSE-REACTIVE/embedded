@@ -87,7 +87,7 @@ The interview ends when the frontier is empty: every branch visited,
 nothing left silently assumed. Do not act before the team confirms
 shared understanding. Then write the draft into the project's `plans/`
 directory, one flat markdown file per plan, following the plan skeleton
-in rules/AGENTS.md (scope header, goal, the change,
+in `AGENTS.md` (scope header, goal, the change,
 invariants, hard boundaries, acceptance criteria, an `invalidation:`
 line beside the trigger, stable IDs, and a `[DEVIATION: …]` marker
 wherever the interview overruled what the source artifact or conversation
