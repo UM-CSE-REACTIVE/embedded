@@ -5,7 +5,7 @@ description: >
   a settled design tree and a plans/ draft, closed by a stateless
   naive-reader audit. INVOKED ONLY by the exact command /grill-me typed
   by a team member; never auto-invoke on conversational phrases. This is
-  the convergence step of greenfield-workflow/WORKFLOW.md — the team
+  the convergence step of the `embedded` repo's WORKFLOW.md — the team
   declares and the agent explores first; grill-me closes what the
   exploration settled.
 argument-hint: >-
