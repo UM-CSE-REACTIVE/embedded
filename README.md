@@ -20,6 +20,7 @@ embedded/
 ├── WORKFLOW.md          the semester contract (read, not run, by the agent)
 ├── AGENTS.md            the agent's standing rules (your agent reads this)
 ├── AGENTS-EXEC.md       the permission-to-run-anything protocol
+├── HONOR-CODE-PLEDGE.md the Honor Code and Peer-Review Pledge (include in your AGENTS.md)
 ├── tools/
 │   └── algorithmic_scoping.py   the scope-sizing script (runs as-is)
 ├── .agents/skills/
