@@ -3,12 +3,13 @@
 A downloadable design workflow for coding agents on a **semester-long MDE
 project** where a team starts from a stakeholder problem. The workflow comprises the
 rules, design contract, algorithmic scoping tool, and skills that together carry a
-team from elevator pitch to usability-tested MVP. You can use any coding agent and
-model of your choice (Claude with Anthropic models, Codex with ChatGPT, Antigravity
-with Gemini, OpenCode or pi with open-weight models, etc.).
+team from elevator pitch to usability-tested MVP. Pick one coding agent for the
+semester (Claude with Anthropic models, Codex with ChatGPT, Antigravity with
+Gemini, OpenCode or pi with open-weight models); models may change during the
+semester, the agent does not.
 
 Everything here is plain markdown and one small Python script. No installers, no
-dependencies, no accounts. Copying files is the whole installation.
+dependencies, no accounts. The repo layout is the installation.
 
 ## What you get
 
@@ -16,15 +17,11 @@ dependencies, no accounts. Copying files is the whole installation.
 embedded/
 ├── README.md            ← you are here
 ├── WORKFLOW.md          the semester contract (read, not run, by the agent)
-├── rules/
-│   ├── AGENTS.md        the agent's standing rules (install this)
-│   └── AGENTS-EXEC.md   the permission-to-run-anything protocol
-├── adapters/            one file per harness: exactly where to copy things
-│   ├── antigravity.md, claude-code.md, 
-│   ├── codex.md, opencode.md, pi.md
+├── AGENTS.md            the agent's standing rules (your agent reads this)
+├── AGENTS-EXEC.md       the permission-to-run-anything protocol
 ├── tools/
 │   └── algorithmic_scoping.py   the scope-sizing script (runs as-is)
-└── skills/
+└── .agents/skills/
     ├── grill-me/        converge a settled design into a plan/story-map draft
     ├── debug/           root cause before any fix
     ├── review/          review a change: bugs, risk, leanness, restructuring
@@ -39,34 +36,35 @@ Work in a terminal. If you have never used one: the text after `$` is
 what you type, then press Enter (the "return" key). Lines not starting
 with `$` are what the computer prints back.
 
-**Step 1 — get the package onto your machine.** Unzip (or clone) the
-package wherever you keep class files, e.g. your home folder. You should
-now have a folder named `greenfield-workflow` containing README.md,
-WORKFLOW.md, and four subfolders.
+**Step 1 — create the team repository** from the course template (see
+the getting-started guide) and clone it locally. Everything the workflow
+produces lives in that repository: README.md, WORKFLOW.md, and the
+subfolders below.
 
-**Step 2 — create the team repository** for the project (GitHub, per
-your course's repo conventions) and clone it locally. Everything the
-workflow produces lives in that repository.
+**Step 3 — pick your harness.** The skills are discovered natively by
+pi, Codex and Antigravity — nothing to install. Claude Code and OpenCode
+need one command from the repo root:
 
-**Step 3 — pick your harness.** Open exactly one file from `adapters/`
-matching the agent your team uses (pi, Claude Code, Codex, Antigravity,
-or OpenCode). It has three numbered steps. Do those three steps. That
-is the entire installation: rules → skills → note WORKFLOW.md's path.
+```bash
+ln -s ../.agents/skills .claude/skills    # Claude Code
+ln -s ../.agents/skills .opencode/skills  # OpenCode
+```
 
-If your harness is not listed: copy `rules/AGENTS.md` into whatever
-file your harness documents as its "rules" or "instructions" file
-(Claude Code: CLAUDE.md; Codex/OpenCode: AGENTS.md; others: check the
-docs), and concatenate `skills/*/SKILL.md` into one SKILLS.md the agent
-can be pointed at.
+(`cp -R .agents/skills .claude/skills` — or the `.opencode/skills`
+variant — works everywhere symlinks don't.)
+
+If your harness is not listed: point it at the `AGENTS.md` at the repo
+root (Claude Code: CLAUDE.md; Codex/OpenCode: AGENTS.md as is; others:
+check the docs), and concatenate `.agents/skills/*/SKILL.md` into one
+SKILLS.md the agent can be pointed at.
 
 Where this workflow's rules conflict with an existing rules file, this
 workflow's rules win within the purview of the workflow — semester
 greenfield design work; outside that purview the existing file stands.
 
-**DISCLAIMER.** The adapters are unvalidated suggestions, provided
-as-is and used at your own risk; treat them as templates and let the
-coding agent that will implement this workflow verify each step
-against its own documentation.
+**NOTE.** The native-discovery claims are verified against each
+harness's current documentation; verify against your harness's own docs
+if anything misbehaves.
 
 **Step 4 — open your project repo in your agent** and start a session.
 The agent now carries the rules. Tell it: "read WORKFLOW.md and start
@@ -85,8 +83,8 @@ interview transcripts; it never writes code before beat 9.
 
 Granting permission to run code is deliberate: by default the agent writes code but
 never runs it. When it says it needs to run something to verify, reply with an
-explicit yes (or your adapter's grant command). The protocol it then follows is in
-`rules/AGENTS-EXEC.md`, which every adapter installs.
+explicit yes (or your harness's grant command). The protocol it then follows is in
+`AGENTS-EXEC.md` at the repo root.
 
 **Step 6 — run the scoping script yourself** at beat 4. It is plain
 Python 3; no packages to install:
