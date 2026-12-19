@@ -23,3 +23,10 @@ and public documentation (staff-maintained).
 plan files here (one flat markdown file per plan, following the plan
 skeleton in `AGENTS.md`). Working papers are not sections and do not
 appear in the Wiki table of contents.
+
+**Audit records.** The required design-critic pass (WORKFLOW.md, beat 5)
+writes its record to `plans/reports/` — findings, then the adjudication
+(decisions taken, findings delegated). The project Wiki links to the
+record; the content is never copied into the wiki, and audit records are
+not sections and do not appear in the Wiki table of contents. The
+registry carries one line per audit (date, scope, adjudication summary).

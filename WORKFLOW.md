@@ -213,16 +213,20 @@ transcribed into — the interview closes, the documents remain.
 
 The beat closes with a comprehension audit (§1–§8, fresh context)
 and, when the proposal's failure modes are operational — background
-sync, camera or sensor pipelines, multi-user state — one **optional
+sync, camera or sensor pipelines, multi-user state — one **required
 hostile read**: a fresh-context critic (`design-critic` persona, `Mode:
-REVIEW`) hunting faulty assumptions and unmitigated risks in the
-technical proposal, its standard bounded by the course's MVP envelope
-("not enterprise-grade" per the story-map spec) so scalability Blockers
+REVIEW` — the persona lives at `.agents/skills/design-critic/persona.md`;
+dispatch it via your agent's skill mechanism) hunting faulty assumptions and unmitigated risks in the
+technical proposal, its standard bounded by the course's MVP envelope — scalability and
+enterprise-hardening are out of scope by contract — so scalability Blockers
 for risks the contract tells the team not to mitigate are noise, not
 findings. The classes it catches — unstated platform defaults, ordering
 assumptions, state-lifecycle assumptions — are the classes the
 naive-reader audit does not: comprehension audits clarity, not risk.
-One dispatch, once; a second round only on Blockers. Then the
+Write the record to `plans/reports/` — findings, then the adjudication:
+design decisions are the team's; findings with no material effect on
+the product's behavior are the agent's to decide. One dispatch, once; a second round
+only on Blockers. Then the
 team's confirmation that shared understanding is reached. **The story map is
 then the contract**: features are locked; changes require renegotiation;
 a dropped feature is replaced, never simply removed.
