@@ -19,14 +19,17 @@ the surrounding artifact sprawl does not.
   the team chooses.
 * **The agent is the artifact factory.** Every document, table,
   diagram, questionnaire draft, and critique is the agent's job. The
-  students' work is interviews, choices, and the viva they must be able
-  to pass.
+  students' work is interviews, choices, and the viva — the course's
+  oral examination — they must be able to pass.
 
 ## The design documents
 
 The design document is eleven section files in `plans/`, one per
-section below, built section by section across the beats — never
-one-shot, never a single megafile. The old pipeline's separate
+section below, built section by section across the beats — the
+workflow's phases — never one-shot, never a single megafile. **These
+artifacts are what the assignments grade:** a design section without
+its beat's work product is unwritable, and the submission assembles
+them — it cannot substitute for them. The old pipeline's separate
 artifacts collapse into these files; submission packs are assembled
 from them, never re-written:
 
@@ -37,7 +40,7 @@ plans/03-pain-points.md           (beat 2 — the tables)
 plans/04-ideas.md                 (beat 3)
 plans/05-scope-menu.md            (beat 4)
 plans/06-technical-proposal.md    (beat 5)
-plans/07-acceptance-criteria.md   (beat 5 — Gherkin, per feature)
+plans/07-acceptance-criteria.md   (beat 5 — Gherkin: GIVEN-WHEN-THEN, per feature)
 plans/08-story-map.md             (beat 5 — the locked contract)
 plans/09-ux-specification.md      (beat 7)
 plans/10-usability-findings.md    (beat 8)
