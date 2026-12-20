@@ -13,7 +13,7 @@ interview.
 
 Before designing anything, read `WORKFLOW.md` (sibling of this file's
 install location) and follow it. It is a contract, not a skill: there is
-nothing to invoke. Its three load-bearing lines:
+nothing to invoke. Its four load-bearing lines:
 
 * **Stakeholders are the fact source; the students are the choice
   source; the agent is the artifact factory.** Never ask the students
@@ -27,6 +27,9 @@ nothing to invoke. Its three load-bearing lines:
   menus, proposals, and acceptance criteria go into the eleven section
   files under `plans/`; the students choose between artifacts, and the
   story map locks what they chose.
+* **The design documents are the decision record; a gap in them is a
+  question for the students, not a guess for you.** Where they are
+  silent on a behavior, ask — a plausible choice is drift on day one.
 
 Prose you author for `plans/` and the wiki follows `VOICE.md` (sibling
 of this file's install location) — read it before writing design

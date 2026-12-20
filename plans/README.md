@@ -24,6 +24,12 @@ plan files here (one flat markdown file per plan, following the plan
 skeleton in `AGENTS.md`). Working papers are not sections and do not
 appear in the Wiki table of contents.
 
+**Verification reporting.** The tests pinning the §7 acceptance criteria
+are part of the build (the repo, on the assignment branch); the section
+file they pin records the outcomes per feature, and the wiki mirrors
+them at submission. The Wiki table of contents gains no entries for
+them.
+
 **Audit records.** The required design-critic pass (WORKFLOW.md, beat 5)
 writes its record to `plans/reports/` — findings, then the adjudication
 (decisions taken, findings delegated). The project Wiki links to the

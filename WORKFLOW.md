@@ -334,6 +334,20 @@ Only now does code exist, and it arrives under the rules layer:
   code.
 * The debug discipline is absolute: a gate failure produces a causal
   chain before a fix, and a fix no arrow predicts is a symptom patch.
+* Every §7 acceptance criterion is pinned by an automated test the team
+  writes. The tests are readable in ten seconds, comprehensive — they
+  cover what the system should do, not the paths that were easy to
+  write — and they touch the real thing: the back end and the live LLM,
+  not mocks of them.
+* Mock data may be used (users, locations, database entries) but must
+  live behind the same data path real data flows through — the code
+  processes mock data exactly as it processes real data. A feature that
+  works only with hard-coded data is a feature that does not work, and
+  the course grades it at most 25%.
+* The design-critic's unmitigated risks order the Skeletal build: the
+  riskiest features first. A spike which runs is not a risk retired — a
+  throwaway spike of a risky unknown informs the build; the risk is
+  retired when the feature works with real data.
 
 The build runs in two waves, and the course grades each wave with its
 own session — **both drops come after the usability study (beat 8)**,
