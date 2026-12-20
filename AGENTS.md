@@ -110,8 +110,9 @@ improvises.
   an explicit execution grant from the operator. A plan is complete as
   soon as file modifications are written. The grant mechanism is
   `AGENTS-EXEC.md` (sibling file): the operator suspends this rule with
-  the exact command your adapter documents; a conversation that merely
-  discusses validation never triggers it.
+  the exact command `/exec`; on harnesses without it, the operator's
+  explicit yes in chat is the grant. A conversation that merely
+  discusses validation never triggers either.
 
 ## Generation: style skills
 

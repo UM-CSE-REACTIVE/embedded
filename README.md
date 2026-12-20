@@ -16,23 +16,23 @@ dependencies, no accounts. The repo layout is the installation.
 ```
 embedded/
 ├── README.md            ← you are here
-├── .gitignore           the course ignore rules (build artifacts, caches)
-├── WORKFLOW.md          the semester contract (read, not run, by the agent)
+├── HONOR-CODE-PLEDGE.md the Honor Code Pledge ((you sign this once; submit as a wiki page)
 ├── AGENTS.md            the agent's standing rules (your agent reads this)
 ├── AGENTS-EXEC.md       the permission-to-run-anything protocol
-├── HONOR-CODE-PLEDGE.md the Honor Code and Peer-Review Pledge (include in your AGENTS.md)
+├── WORKFLOW.md          the semester contract (read, not run, by the agent)
+├── tools/
+    └── algorithmic_scoping.py   the scope-sizing script (runs as-is)
+├── plans/               the design documents of record (see plans/README.md)   
+├── .gitignore           the course ignore rules (build artifacts, caches)
 ├── .claude/skills       → .agents/skills (symlink, for Claude Code)
 ├── .opencode/skills     → .agents/skills (symlink, for OpenCode)
-├── tools/
-│   └── algorithmic_scoping.py   the scope-sizing script (runs as-is)
-├── .agents/skills/
-│   ├── grill-me/        converge a settled design into a plan/story-map draft
-│   ├── debug/           root cause before any fix
-│   ├── review/          review a change: bugs, risk, leanness, restructuring
-│   ├── comprehension/   naive-reader auditor (a persona, not a command)
-│   ├── design-critic/   hostile risk auditor for operational proposals (persona)
-│   └── {go,py,rs,ts,kotlin,swift}-style/
-└── plans/               the design documents of record (see plans/README.md)
+└── .agents/skills/      (for Antigravity, Codex, pi)
+    ├── grill-me/        converge a settled design into a plan/story-map draft
+    ├── comprehension/   naive-reader auditor (a EGM persona, not a command)
+    ├── design-critic/   hostile risk auditor for operational proposals (EGM persona)    
+    ├── review/          code review: bugs, risk, leanness, restructuring
+    ├── debug/           root cause before any fix
+    └── {go,py,rs,ts,kotlin,swift}-style/
 ```
 
 ## Install — step by step
@@ -81,11 +81,15 @@ interview transcripts; it never writes code before beat 9.
   a findings report you adjudicate.
 - `/debug` — applies to **code**, and only when a bug surfaces (or paste
   the error); the agent must find the root cause before fixing anything.
+- `/exec` — the grant that lets the agent run code: it suspends the
+  write-only default and loads `AGENTS-EXEC.md`'s three-gate protocol.
+  pi-specific; on other harnesses, the harness's approval prompt — your
+  explicit yes — is the grant.
 
 Granting permission to run code is deliberate: by default the agent writes code but
 never runs it. When it says it needs to run something to verify, reply with an
-explicit yes (or your harness's grant command). The protocol it then follows is in
-`AGENTS-EXEC.md` at the repo root.
+explicit yes — or, on pi, the exact command `/exec`. The protocol it then follows
+is in `AGENTS-EXEC.md` at the repo root.
 
 **Step 6 — run the scoping script yourself** at beat 4. It is plain
 Python 3; no packages to install:
@@ -124,6 +128,6 @@ questionnaire cannot substitute for reading the code.
 
 <hr>
 
-Prepared by Sugih Jamin | Last updated: December 18th, 2026
+Prepared by Sugih Jamin | Last updated: December 20th, 2026
 
 **Acknowledgments**: *GLM 5.3 Flash helped prepare the template. All structural concepts, technical details, and final editorial decisions remain entirely my responsibility. This work was made possible by the generous kWh support from Neuralwatt. Thank you.*
