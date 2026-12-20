@@ -3,7 +3,7 @@
 Portable extraction of a working practitioner's agent rules, stripped of
 every institution-specific mechanism (machines, sync contracts, memory
 machinery). Install per your harness's adapter; this file plus its
-siblings (`WORKFLOW.md`, `VOICE.md`) are the whole rules layer. These
+siblings ( `AGENTS-EXEC.md`, `WORKFLOW.md`, `VOICE.md`) are the whole rules layer. These
 rules are standard operating procedure,
 unchanged; the design contract below is greenfield-specific — a
 greenfield project has no codebase to explore, it has stakeholders to
@@ -33,10 +33,10 @@ nothing to invoke. Its four load-bearing lines:
 
 Prose you author for `plans/` and the wiki follows `VOICE.md` (sibling
 of this file's install location) — read it before writing design
-prose. A writing sample you supply takes its template role: the sample
-wins over the negative list.
+prose. This file is the writing sample: where its prose and
+`VOICE.md`'s negative list disagree, the prose wins.
 
-## Craftsman's Creed
+## Craftsman's Creed (職人気質--如切如磋，如琢如磨)
 
 Refine relentlessly toward a more perfect outcome — cutting, filing;
 carving, polishing — never toward the least work: spend whatever the
@@ -108,13 +108,10 @@ improvises.
 * **Static Output Only (default):** write code and plans as static text
   transforms. NEVER run, build, compile, test, or validate code without
   an explicit execution grant from the operator. A plan is complete as
-  soon as file modifications are written. The grant mechanism is
-  `AGENTS-EXEC.md` (sibling file): the operator suspends this rule with
-  the exact command `/exec` — the skill bundled at
-  `.agents/skills/exec/`. A conversation that merely discusses
+  soon as file modifications are written. The operator suspends this rule with
+  the exact command `/exec`. A conversation that merely discusses
   validation never triggers it, and the operator's explicit yes in chat
-  remains the fallback grant. A conversation that merely
-  discusses validation never triggers either.
+  remains the fallback grant.
 
 ## Generation: style skills
 
