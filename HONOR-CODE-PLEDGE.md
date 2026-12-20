@@ -1,8 +1,9 @@
 # Honor Code and Peer-Review Pledge
 
-Part of the submission: include this pledge in your team's `AGENTS.md`
-(see the course's *What to Submit* section), signed by all members of the
-team — select `HAVE` or `HAVE NOT`, then sign (legal name) and date.
+Add a link to this file from your project Wiki ToC, then select `HAVE` or `HAVE NOT`, sign
+(legal names and UMIDs) and date it here. The pledge covers all the work you submit in
+this course for the entire semester — every tutorial and the course project — so sign it
+once, carefully, and keep it current if your tooling changes.
 
 ```
 Honor Code and Peer-Review Pledge:
@@ -17,7 +18,6 @@ project code base and confirm that every team member understands the
 execution paths of their assigned modules. We have not concealed any 
 violations of the Honor Code.
 
-Signed: _________________________  Date: ___________________
 Signed: _________________________  Date: ___________________
 Signed: _________________________  Date: ___________________
 Signed: _________________________  Date: ___________________

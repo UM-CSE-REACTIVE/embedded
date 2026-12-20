@@ -132,6 +132,5 @@ questionnaire cannot substitute for reading the code.
 
 <hr>
 
-Prepared by Sugih Jamin | Last updated: December 20th, 2026
-
-**Acknowledgments**: *GLM 5.3 Flash helped prepare the template. All structural concepts, technical details, and final editorial decisions remain entirely my responsibility. This work was made possible by the generous kWh support from Neuralwatt. Thank you.*
+Prepared by Ryan Chen and Sugih Jamin — credits and acknowledgements:
+[CREDITS.md](CREDITS.md).
