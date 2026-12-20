@@ -132,5 +132,5 @@ questionnaire cannot substitute for reading the code.
 
 <hr>
 
-Prepared by Ryan Chen and Sugih Jamin — credits and acknowledgements:
+Prepared by Sugih Jamin — credits and acknowledgements:
 [CREDITS.md](CREDITS.md).
