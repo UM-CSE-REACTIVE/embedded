@@ -76,9 +76,11 @@ interview transcripts; it never writes code before beat 9.
 - `/grill-me` — beat 5's convergence interview: locks the settled
   scope into the technical proposal, acceptance criteria, and story
   map. (Not before — see the trap below.)
-- `/review` — before each course code drop, to get a findings report.
-- `/debug` (or just paste an error) — when something breaks; the agent
-  must find the root cause before fixing anything.
+- `/review` — applies to **code**: run it after implementation, before
+  build, test, and validation — before each course code drop, it returns
+  a findings report you adjudicate.
+- `/debug` — applies to **code**, and only when a bug surfaces (or paste
+  the error); the agent must find the root cause before fixing anything.
 
 Granting permission to run code is deliberate: by default the agent writes code but
 never runs it. When it says it needs to run something to verify, reply with an

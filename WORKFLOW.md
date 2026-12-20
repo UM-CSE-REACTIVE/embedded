@@ -332,8 +332,9 @@ Only now does code exist, and it arrives under the rules layer:
   under an explicit grant. Static Output Only holds by default.
 * Each language's style skill loads before writing or reviewing its
   code.
-* The debug discipline is absolute: a gate failure produces a causal
-  chain before a fix, and a fix no arrow predicts is a symptom patch.
+* The debug discipline is absolute, and `/debug` runs only when a bug
+  surfaces: a gate failure produces a causal chain before a fix, and a
+  fix no arrow predicts is a symptom patch.
 * Every §7 acceptance criterion is pinned by an automated test the team
   writes. The tests are readable in ten seconds, comprehensive — they
   cover what the system should do, not the paths that were easy to
@@ -365,7 +366,8 @@ so the UX spec the code implements is the one that survived testing:
    course spec. Grading session two: the `MVP Completed` column, the
    final demo, and the second code review.
 
-`/review` runs before each drop; findings change nothing until the team
+`/review` runs on **code**, after implementation and before each drop's
+build, test, and validation; findings change nothing until the team
 decides. Card-to-code links are maintained as features complete,
 merged/duplicated code is flagged for card merging rather than counted
 twice, and the final Wiki documentation (Getting Started, architecture,
