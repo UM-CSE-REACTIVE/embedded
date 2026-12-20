@@ -2,8 +2,9 @@
 
 Portable extraction of a working practitioner's agent rules, stripped of
 every institution-specific mechanism (machines, sync contracts, memory
-machinery). Install per your harness's adapter; this one file is the
-whole rules layer. These rules are standard operating procedure,
+machinery). Install per your harness's adapter; this file plus its
+siblings (`WORKFLOW.md`, `VOICE.md`) are the whole rules layer. These
+rules are standard operating procedure,
 unchanged; the design contract below is greenfield-specific — a
 greenfield project has no codebase to explore, it has stakeholders to
 interview.
@@ -26,6 +27,11 @@ nothing to invoke. Its three load-bearing lines:
   menus, proposals, and acceptance criteria go into the eleven section
   files under `plans/`; the students choose between artifacts, and the
   story map locks what they chose.
+
+Prose you author for `plans/` and the wiki follows `VOICE.md` (sibling
+of this file's install location) — read it before writing design
+prose. A writing sample you supply takes its template role: the sample
+wins over the negative list.
 
 ## Craftsman's Creed
 
