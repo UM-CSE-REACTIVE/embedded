@@ -9,7 +9,7 @@ description: >
 
 # /exec — the execution grant
 
-On invocation: read `AGENTS-EXEC.md` at the repo root and follow its
+On invocation: read `.agents/AGENTS-EXEC.md` and follow its
 three-gate protocol in order. The gates suspend the write-only default
 for this session — code runs only as the protocol permits, and every
 run is verified as the protocol requires.

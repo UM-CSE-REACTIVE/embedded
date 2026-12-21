@@ -52,7 +52,7 @@ plans/11-alternatives.md          (beat 5, viva armor, see below)
 Wiki's table of contents mirrors it for grading and public
 documentation. Skills such as `/grill-me` may write additional working
 plans alongside the eleven; those are working papers, not sections.
-Prose register: `AGENTS-VOICE.md` at the repo root. Read it before writing any
+Prose register: under `.agents/` — read it before writing any
 of these files.
 
 **No code, ever, before beat 9.** During beats 1–8 the agent resists
@@ -331,7 +331,7 @@ trigger contract renegotiation, not a silent edit.
 
 Only now does code exist, and it arrives under the rules layer:
 
-* Every run follows `AGENTS-EXEC.md`, the three-gate protocol
+* Every run follows the verified-execution protocol
   under an explicit grant. Static Output Only holds by default.
 * Each language's style skill loads before writing or reviewing its
   code.
