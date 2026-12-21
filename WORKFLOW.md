@@ -52,7 +52,7 @@ plans/11-alternatives.md          (beat 5, viva armor, see below)
 Wiki's table of contents mirrors it for grading and public
 documentation. Skills such as `/grill-me` may write additional working
 plans alongside the eleven; those are working papers, not sections.
-Prose register: `VOICE.md` at the repo root. Read it before writing any
+Prose register: `AGENTS-VOICE.md` at the repo root. Read it before writing any
 of these files.
 
 **No code, ever, before beat 9.** During beats 1–8 the agent resists

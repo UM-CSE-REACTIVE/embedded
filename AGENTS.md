@@ -1,9 +1,9 @@
-# AGENTS.md — the greenfield workflow's rules
+# AGENTS.md — the MDE project workflow's rules
 
 Portable extraction of a working practitioner's agent rules, stripped of
 every institution-specific mechanism (machines, sync contracts, memory
 machinery). Install per your harness's adapter; this file plus its
-siblings ( `AGENTS-EXEC.md`, `WORKFLOW.md`, `VOICE.md`) are the whole rules layer. These
+siblings ( `AGENTS-EXEC.md`, `WORKFLOW.md`, `AGENTS-VOICE.md`) are the whole rules layer. These
 rules are standard operating procedure,
 unchanged; the design contract below is greenfield-specific — a
 greenfield project has no codebase to explore, it has stakeholders to
@@ -31,10 +31,10 @@ nothing to invoke. Its four load-bearing lines:
   question for the students, not a guess for you.** Where they are
   silent on a behavior, ask — a plausible choice is drift on day one.
 
-Prose you author for `plans/` and the wiki follows `VOICE.md` (sibling
+Prose you author for `plans/` and the wiki follows `AGENTS-VOICE.md` (sibling
 of this file's install location) — read it before writing design
 prose. This file is the writing sample: where its prose and
-`VOICE.md`'s negative list disagree, the prose wins.
+`AGENTS-VOICE.md`'s negative list disagree, the prose wins.
 
 ## Craftsman's Creed (職人気質--如切如磋，如琢如磨)
 
