@@ -18,7 +18,7 @@ embedded/
 ├── README.md            ← you are here
 ├── HONOR-CODE-PLEDGE.md the Honor Code Pledge ((you sign this once; submit as a wiki page)
 ├── AGENTS.md            the agent's standing rules (your agent reads this)
-├── WORKFLOW.md          the semester contract (read, not run, by the agent)
+├── WORKFLOW.md          the semester contract (you read, agent enforced)
 ├── tools/
     └── algorithmic_scoping.py   the scope-sizing script (runs as-is)
 ├── plans/               the design documents of record (see plans/README.md)   
