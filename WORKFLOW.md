@@ -50,7 +50,7 @@ plans/11-alternatives.md          (beat 5, viva armor, see below)
 §N in this document refers to section N, the corresponding file in
 `plans/`. `plans/README.md` is the registry of record, and the project
 Wiki's table of contents mirrors it for grading and public
-documentation. Skills such as `/grill-me` may write additional working
+documentation. Skills such as `/grill` may write additional working
 plans alongside the eleven; those are working papers, not sections.
 Prose register: under `.agents/` — read it before writing any
 of these files.
@@ -189,7 +189,7 @@ defends this choice, and the script output is its evidence.
 ### Beat 5, Converge: proposal, criteria, story map, contract
 
 With the scope picked, the convergence machinery runs: this is where
-`/grill-me` applies if installed (see `AGENTS.md`), with the
+`/grill` applies if installed (see `AGENTS.md`), with the
 interview working the settled scope:
 
 1. **§6 Technical proposal**: prose and block diagrams, still no code.
@@ -212,7 +212,7 @@ proposition. Supportive flows (sign-up, login) stay out unless they
    implementation sessions from hallucinating decisions the team never
    made.
 
-The `/grill-me` draft, where used, is working paper; `plans/06-technical-proposal.md`,
+The `/grill` draft, where used, is working paper; `plans/06-technical-proposal.md`,
 `07-acceptance-criteria.md` and `08-story-map.md` are the durable record it is
 transcribed into; the interview closes, the documents remain.
 

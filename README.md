@@ -26,8 +26,8 @@ embedded/
 ├── .claude/skills       → .agents/skills (symlink, for Claude Code)
 ├── .opencode/skills     → .agents/skills (symlink, for OpenCode)
 └── .agents/skills/      (for Antigravity, Codex, pi)
-    ├── grill-me/        converge a settled design into a plan/story-map draft
-    ├── comprehension/   naive-reader auditor (a EGM persona, not a command)
+    ├── grill/        converge a settled design into a plan/story-map draft
+    ├── comprehension/   naive-reader auditor (an EGM persona, not a command)
     ├── design-critic/   hostile risk auditor for operational proposals (EGM persona)    
     ├── review/          code review: bugs, risk, leanness, restructuring
     ├── exec/            build, test, validate    
@@ -73,7 +73,7 @@ interview transcripts; it never writes code before beat 9.
 
 **Step 5 — know the commands.** Type them exactly, lowercase:
 
-- `/grill-me` — beat 5's convergence interview: locks the settled
+- `/grill` — beat 5's convergence interview: locks the settled
   scope into the technical proposal, acceptance criteria, and story
   map. (Not before — see the trap below.)
 - `/review` — applies to **code**: run it after implementation, before
@@ -108,7 +108,7 @@ the stretch-goal expansions. The team picks from the menu.
 
 ## The two traps
 
-**Do not open the project with `/grill-me`.** That command is beat 5,
+**Do not open the project with `/grill`.** That command is beat 5,
 not beat 1: it interviews the team to lock in decisions — and there is
 nothing to lock in until the interviews happened, the pain-point tables
 exist, the scoping script ran, and the team picked a scope. The beats

@@ -19,7 +19,7 @@ and public documentation (staff-maintained).
 | `10-usability-findings.md` | §10 Usability findings | 8 |
 | `11-alternatives.md` | §11 Alternatives & rejections | 5 |
 
-**Working papers.** Skills such as `/grill-me` may write additional
+**Working papers.** Skills such as `/grill` may write additional
 plan files here (one flat markdown file per plan, following the plan
 skeleton in `AGENTS.md`). Working papers are not sections and do not
 appear in the Wiki table of contents.
