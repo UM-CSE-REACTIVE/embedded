@@ -3,8 +3,8 @@
 Portable extraction of a working practitioner's agent rules, stripped of
 every institution-specific mechanism (machines, sync contracts, memory
 machinery). Install per your harness's adapter; this file sits at the
-repo root with `WORKFLOW.md`, and the agent-reference files
-(`AGENTS-EXEC.md`, `AGENTS-VOICE.md`) live under `.agents/`. These
+repo root with `WORKFLOW.md`, and the agent-reference files live under
+`.agents/`. These
 rules are standard operating procedure,
 unchanged; the design contract below is greenfield-specific — a
 greenfield project has no codebase to explore, it has stakeholders to
