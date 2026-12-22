@@ -16,7 +16,7 @@ dependencies, no accounts. The repo layout is the installation.
 ```
 embedded/
 ├── README.md            ← you are here
-├── HONOR-CODE-PLEDGE.md the Honor Code Pledge ((you sign this once; submit as a wiki page)
+├── HONOR-CODE-PLEDGE.md the Honor Code Pledge (you sign this once; submit as a wiki page)
 ├── AGENTS.md            the agent's standing rules (your agent reads this)
 ├── WORKFLOW.md          the semester contract (you read, agent enforced)
 ├── tools/
@@ -25,9 +25,14 @@ embedded/
 ├── .gitignore           the course ignore rules (build artifacts, caches)
 ├── .claude/skills       → .agents/skills (symlink, for Claude Code)
 ├── .opencode/skills     → .agents/skills (symlink, for OpenCode)
-├── .agents/skills/      the skills you invoke: /grill, /review, /debug, /exec —
-│   plus `comprehension/`, the naive-reader auditor the agent dispatches
-│   fresh at every design close (and for the Goldfish critique)
+├── .agents/skills/      (for Antigravity, Codex, pi)
+│   ├── grill/        converge a settled design into a plan/story-map draft
+│   ├── comprehension/   naive-reader auditor (an EGM persona, not a command)
+│   ├── design-critic/   hostile risk auditor for operational proposals (EGM persona)
+│   ├── review/          code review: bugs, risk, leanness, restructuring
+│   ├── exec/            build, test, validate
+│   ├── debug/           root cause before any fix
+│   └── {go,py,rs,ts,kotlin,swift}-style/
 └── .agents/README.md    the full skill inventory (design-critic and the
     style guides your agent uses without your involvement)
 ```
