@@ -1,15 +1,14 @@
 # UM EECS 498-002 Embedded AI project repo template
 
-A downloadable design workflow for coding agents on a **semester-long MDE
-project** where a team starts from a stakeholder problem. The workflow comprises the
-rules, design contract, algorithmic scoping tool, and skills that together carry a
-team from elevator pitch to usability-tested MVP. Pick one coding agent for the
-semester (Claude with Anthropic models, Codex with ChatGPT, Antigravity with
-Gemini, OpenCode or pi with open-weight models); models may change during the
-semester, the agent does not.
+A downloadable design workflow for coding agents on a **semester-long MDE project**
+where a team starts from a stakeholder problem. The workflow comprises the rules,
+design contract, algorithmic scoping tool, and skills that together carry a team from
+elevator pitch to usability-tested MVP.
 
-Everything here is plain markdown and one small Python script. No installers, no
-dependencies, no accounts. The repo layout is the installation.
+Models may change during a project, but you may find it simpler to pick *one* coding
+agent for the semester, or at least the duration of a project (Claude with Anthropic
+models, Codex with ChatGPT, Antigravity with Gemini, OpenCode or pi with open-weight
+models).
 
 ## What you get
 
@@ -119,13 +118,6 @@ no code is graded before the design has survived testing.
 tables must name the interviewees who voiced it. An unsourced
 requirement is the one defect this whole workflow exists to prevent —
 it is what the course's grading and the viva are built to catch.
-
-## When this workflow does NOT fit
-
-This is the greenfield package: nothing exists yet, and the design
-space lives in stakeholder interviews. If your project extends an
-**existing** codebase, this contract is the wrong shape — an interview
-questionnaire cannot substitute for reading the code.
 
 <hr>
 

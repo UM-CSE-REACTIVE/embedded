@@ -1,12 +1,16 @@
 # WORKFLOW.md — the greenfield design contract
 
-A contract, not a skill: plain prose the agent reads, with nothing to
-invoke and no trigger to fire. It governs a **semester-long greenfield
-project**: a mobile app built from a stakeholder problem, not from an
-existing codebase. It is the simplification of the full
-Elephant-Goldfish pipeline that produced a working term. The
-interviews, the scoping math, the story map, and the usability loop all
-survive; the surrounding artifact sprawl does not.
+This workflow governs a **semester-long greenfield project**: a mobile app built from
+a stakeholder problem, not from an existing codebase. It is an adaptation and
+simplification of the full Elephant-Goldfish pipeline. It incorporates stakeholder
+interviews, project scoping to produce a story map, usability testing, and a
+two-stage prototyping: Skeletal Product and MVP.
+
+This worflow is for a greenfield project where nothing exists yet, where the design
+space incubates in and emerges from stakeholder interviews. For projects that extend
+an **existing** codebase, such as 498-008's ULCS projects, this contract is the wrong
+shape — an interview questionnaire cannot substitute for reading the code. Do not use
+this workflow for brownfield projects, consider the [brownfield workflow](https://github.com/UM-CSE-REACTIVE/agentic) instead.
 
 ## Roles: who is the source of what
 
