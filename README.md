@@ -25,14 +25,7 @@ embedded/
 ├── .gitignore           the course ignore rules (build artifacts, caches)
 ├── .claude/skills       → .agents/skills (symlink, for Claude Code)
 ├── .opencode/skills     → .agents/skills (symlink, for OpenCode)
-├── .agents/skills/      (for Antigravity, Codex, pi)
-│   ├── grill/        converge a settled design into a plan/story-map draft
-│   ├── comprehension/   naive-reader auditor (an EGM persona, not a command)
-│   ├── design-critic/   hostile risk auditor for operational proposals (EGM persona)
-│   ├── review/          code review: bugs, risk, leanness, restructuring
-│   ├── exec/            build, test, validate
-│   ├── debug/           root cause before any fix
-│   └── {go,py,rs,ts,kotlin,swift}-style/
+├── .agents/skills/      the skills you invoke: /grill, /review, /debug, /exec
 └── .agents/README.md    the full inventory of what ships in .agents/ — the
     personas and style guides your agent uses without your involvement
 ```
