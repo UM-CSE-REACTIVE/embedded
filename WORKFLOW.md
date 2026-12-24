@@ -26,6 +26,10 @@ this workflow for brownfield projects, consider the [brownfield workflow](https:
   students' work is interviews, choices, and the viva, the course's
   oral examination they must be able to pass.
 
+This contract binds both parties to the division of labor. The coding agent follows
+it as its rules, and the students follows it as their process. **The operator in this
+document is you, the student.**
+
 ## The design documents
 
 The design document is eleven section files in `plans/`, one per

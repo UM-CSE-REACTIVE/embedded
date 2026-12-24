@@ -68,7 +68,7 @@ workflow.
   acceptance criteria, and story map (**not** before — see the trap below).
 - `/review` — applies to *code*: run it after implementation, before build, test, and
   validation — before each code drop, it returns a findings report you adjudicate.
-- `/exec` — grants agent permission to run code: it suspends the write-only default
+- `/exec` — grants agent permission to run *code*: it suspends the write-only default
   and loads the three-gate protocol; your harness's own approval prompts may still
   apply.
 - `/debug` — applies to *code*, and only when a bug surfaces; the agent must find the
