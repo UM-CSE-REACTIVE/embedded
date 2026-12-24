@@ -337,7 +337,8 @@ trigger contract renegotiation, not a silent edit.
 
 ### Beat 9, Build: two drops, both after usability
 
-Only now does code exist, and it arrives under the rules layer:
+Only now does code exist. This beat is the build procedure — nothing
+outside it needs inventing — and it arrives under the rules layer:
 
 * Every run follows the verified-execution protocol
   under an explicit grant. Static Output Only holds by default.
