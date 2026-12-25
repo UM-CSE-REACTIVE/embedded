@@ -1,15 +1,16 @@
 # UM EECS 498-002 Embedded AI project repo template
 
 A downloadable design workflow for coding agents on a **semester-long MDE project**
-where a team starts from a stakeholder problem. Inst
+where a team starts from a stakeholder problem. The workflow comprises the rules,
+design contract, algorithmic scoping tool, and skills that together carry a team from
+elevator pitch to usability-tested MVP.
 
 We assume you have created your team repository from this course template following
 the [getting-started
-guide](https://agentic.eecs.umich.edu/getting-started-github-embedded) and cloned your
-repo locally. Everything the workflow produces lives in your repository: this `README.md`,
-`WORKFLOW.md`, and the subfolders below.
+guide](https://embedded.eecs.umich.edu/mde/getting-started-github-mde) and cloned your
+repo locally. Everything the workflow produces lives in this repository.
 
-## What you get
+## What ships in the template
 
 ```
 embedded/
@@ -48,29 +49,28 @@ concatenate `.agents/skills/*/SKILL.md` into one `SKILLS.md` the agent can be po
 at.
 
 Where this workflow's rules conflict with an existing rules file, this workflow's
-rules win within the purview of the workflow — semester greenfield design work;
-outside that purview the existing file stands.
+rules win within the purview of the workflow: the semester-long greenfield project
+design and implementation; outside that purview the existing file stands.
 
-**NOTE.** The native-discovery claims are verified against each
-harness's current documentation; verify against your harness's own docs
-if anything misbehaves.
+**NOTE.** The `skills/` folder setups are verified against each harness's current
+documentation; verify against your harness's own docs if anything misbehaves.
 
 **Step 2 — open your project repo in your agent** and start a session. The agent now
 carries the rules. Tell it: "read `WORKFLOW.md` and start beat 1." The contract tells
 the agent how to behave for the rest of the term: it drafts, the team chooses; it
 derives every table from the interview transcripts; it never writes code before beat
-9. You must read `WORKFLOW.md` also to familiarize yourself with the cadence of the
-workflow.
+9. You are also **required** to read `WORKFLOW.md` also to familiarize yourself with
+the cadence of the workflow.
 
 **Step 3 — know the commands.** Type them exactly, lowercase:
 
 - `/grill` — convergence: locks the settled scope into the technical proposal,
-  acceptance criteria, and story map (**not** before — see the trap below).
+  acceptance criteria, and story map (**not** before — see the *trap* below).
 - `/review` — applies to *code*: run it after implementation, before build, test, and
   validation — before each code drop, it returns a findings report you adjudicate.
-- `/exec` — grants agent permission to run *code*: it suspends the write-only default
-  and loads the three-gate protocol; your harness's own approval prompts may still
-  apply.
+- `/exec` — grants agent permission to build and run *code*: it suspends the
+  write-only default and loads the three-gate protocol; your harness's own approval
+  prompts may still apply.
 - `/debug` — applies to *code*, and only when a bug surfaces; the agent must find the
   root cause before fixing anything.
 
@@ -78,11 +78,11 @@ Granting permission to run code is deliberate: by default the agent writes code 
 never runs it. When it says it needs to run something to verify, reply with an
 explicit *yes* — or type the exact command `/exec`. The protocol it then follows is
 the repo's verified-execution protocol, documented in `agents/AGENTS-EXEC.md`. You
-may need to run two instances of your agent, one on your laptop and another on your
-backend server. Your laptop may not be set up to build, validate, test your back-end
-code (missing HTTPS support and SQLite db, for example) and vice versa your server
-may not be set up to build, validate, text your front-end code (missing Xcode or
-Android Studio). Hence the explicit `/exec` command.
+may need to clone your repo twice and run two instances of your agent, one on your
+laptop and another on your backend server. Your laptop may not be set up to build,
+validate, test your back-end code (missing HTTPS support and SQLite db, for example)
+and vice versa your server may not be set up to build, validate, and test your
+front-end code (missing Xcode or Android Studio). Hence the explicit `/exec` command.
 
 **Step 4 — run the scoping script yourself** at beat 4. It is plain Python 3; no
 packages to install:

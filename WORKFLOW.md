@@ -8,27 +8,26 @@ two-stage prototyping: Skeletal Product and MVP.
 
 This worflow is for a greenfield project where nothing exists yet, where the design
 space incubates in and emerges from stakeholder interviews. For projects that extend
-an **existing** codebase, such as 498-008's ULCS projects, this contract is the wrong
-shape — an interview questionnaire cannot substitute for reading the code. Do not use
-this workflow for brownfield projects, consider the [brownfield workflow](https://github.com/UM-CSE-REACTIVE/agentic) instead.
+an **existing** codebase, such as 498-008's ULCS projects, do not use this workflow,
+consider the [brownfield workflow](https://github.com/UM-CSE-REACTIVE/agentic)
+instead.
 
 ## Roles: who is the source of what
 
-* **Stakeholders are the fact source.** Pain points come from interview
-  transcripts, never from imagination. Every row of every table names
-  how many interviewees voiced it.
-* **The students are the choice source.** The agent outlines; the
-  students flesh out and decide. The agent never decides the scope,
-  the base pick, or the design direction: it presents artifacts and
-  the team chooses.
-* **The agent is the artifact factory.** Every document, table,
-  diagram, questionnaire draft, and critique is the agent's job. The
-  students' work is interviews, choices, and the viva, the course's
-  oral examination they must be able to pass.
-
 This contract binds both parties to the division of labor. The coding agent follows
 it as its rules, and the students follows it as their process. **The operator in this
-document is you, the student.**
+document is you, the students.**
+
+* **Stakeholders are the fact source.** Pain points come from interview transcripts,
+  not from your imagining nor brainstorming sessions. Every row of every table names
+  how many interviewees voiced it.
+* **The operator is the choice adjudicator.** The agent outlines; the operator
+  fleshes out and decides. The agent never decides the scope, the base pick, or the
+  design direction: it presents artifacts and the team chooses.
+* **The agent is the artifact factory.** Every document, table, diagram,
+  questionnaire draft, and critique is the agent's job. The students' work is
+  interviews, choices, and the viva, the course's oral examination they must be able
+  to pass.
 
 ## The design documents
 
