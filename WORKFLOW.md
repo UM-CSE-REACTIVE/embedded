@@ -15,7 +15,7 @@ instead.
 ## Roles: who is the source of what
 
 This contract binds both parties to the division of labor. The coding agent follows
-it as its rules, and the students follows it as their process. **The operator in this
+it as its rules, and students follow it as their process. **The operator in this
 document is you, the students.**
 
 * **Stakeholders are the fact source.** Pain points come from interview transcripts,
