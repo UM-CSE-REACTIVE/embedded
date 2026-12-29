@@ -27,11 +27,10 @@ embedded/
 ├── .agents/README.md    inventory of what else ships in .agents/
 └── .agents/skills/      (for Antigravity, Codex, pi)
     ├── grill/           converge a settled design into a plan draft
-    ├── coach/           viva-prep tutor: explain, dissect, quiz (HOWTO-COACH.md)
     ├── review/          code review: bugs, risk, leanness, restructuring
     ├── exec/            build, test, validate
-    ├── coach/           viva-prep tutor: explain, dissect, quiz (HOWTO-COACH.md)
-    └── debug/           root cause before any fix
+    ├── debug/           root cause before any fix
+    └── coach/           viva-prep tutor: explain, dissect, quiz (HOWTO-COACH.md)
 ```
 
 ## Installation
