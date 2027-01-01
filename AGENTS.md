@@ -33,7 +33,7 @@ nothing to invoke. Its four load-bearing lines:
   silent on a behavior, ask — a plausible choice is drift on day one.
 
 Prose you author for `plans/` and the wiki follows the prose register
-under `.agents/` — read it before writing design prose. This file is
+`.agents/VOICE.md` — read it before writing design prose. This file is
 the writing sample: where its prose and that register's negative list
 disagree, the prose wins.
 

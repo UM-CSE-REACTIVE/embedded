@@ -3,7 +3,8 @@
 The design document is the eleven section files below, one per section
 of WORKFLOW.md's contract, built section by section across the beats.
 They are mirrored in the project Wiki's table of contents for grading
-and public documentation (staff-maintained).
+and public documentation (operator-maintained). Prose register:
+`.agents/VOICE.md` — read it before authoring any prose here.
 
 | File | Section | Beat |
 |---|---|---|
